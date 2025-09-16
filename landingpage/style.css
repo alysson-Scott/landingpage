@@ -1,0 +1,117 @@
+*{
+    margin: 0%;
+    border: 0%;
+    z-index:1000;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+}
+
+
+.container1{
+    width: 100%;
+    height: 8%;
+}
+
+.navbar{
+      background:#000;
+      height: 100%;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-around;
+}
+
+.links{
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.link{
+    text-decoration: none;
+    color:#fff;
+    font-size: large;
+}
+
+.link:hover{
+    color: #a0a0a0;
+}
+
+.botoes{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+    height: 100%;
+}
+
+.login{
+    background-color: #000;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    height: 50%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login:hover{
+    color: #a0a0a0;
+    border-radius: 20px;
+    width: 100px;
+    height: 50%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cadastro{
+    background-color: #fff  ;
+    margin-left: 20px;
+    color: black;
+    border-radius: 20px;
+    width: 100px;
+    height: 50%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cadastro:hover{
+    background-color: #a0a0a0 ;
+    color: #000 ;
+    border-radius: 20px;
+    width: 100px;
+    height: 50%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.logo{
+    display: flex;
+    flex-direction: row;
+    color: white;
+}
+
+.webflow{
+    color: white;
+    font-family: serif;
+}   
+
+.container2{
+    height: 100%;
+    position: relative;
+}
+
